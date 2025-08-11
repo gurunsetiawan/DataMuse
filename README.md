@@ -41,10 +41,23 @@ An AI-powered data analysis tool specifically designed for creative professional
    ```bash
    pip install streamlit pandas numpy plotly openai openpyxl
    ```
-3. Add your OpenAI API key to environment variables:
+3. Set up your environment variables:
    ```bash
-   export OPENAI_API_KEY="your-api-key-here"
+   # Copy the environment template
+   cp .env.example .env
+   
+   # Edit .env and add your OpenAI API key
+   # OPENAI_API_KEY=sk-your-actual-api-key-here
    ```
+
+### Secure Configuration
+This project includes credential protection:
+- **`.env.example`** - Template for environment variables
+- **`config.example.py`** - Configuration class template  
+- **`.streamlit/secrets.toml.example`** - Streamlit secrets template
+- **`.gitignore`** - Protects credentials from being committed
+
+**Important**: Never commit actual API keys or credentials to version control.
 
 ### Running the Application
 ```bash
